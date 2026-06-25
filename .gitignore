@@ -1,0 +1,37 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.next/
+.turbo/
+.cache/
+coverage/
+.claude/.ccg-changes
+
+# Large media assets (背板 backdrops / sponsor walls) — keep out of git
+背板/
+*.mp4
+*.mov
+
+# macOS launcher aliases
+*.command替身
+.gitnexus
+
+# runtime pgid files (written by start_backend.py / start_frontend)
+*.pgid
+
+# local agent tooling (regenerable; not project source)
+.claude/skills/
+.claude/plan/
+
+# 廠商片逐支播放計數(runtime, proof-of-play)
+obs-config/sponsor-play-counts.json

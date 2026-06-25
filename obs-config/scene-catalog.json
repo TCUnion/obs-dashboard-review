@@ -1,0 +1,17 @@
+{
+  "_comment": "Scene descriptions for AI scene director. Names MUST match OBS scene names exactly. Entries not matching any OBS scene are ignored.",
+  "scenes": [
+    { "name": "開幕", "description": "賽事開幕影片序列（憲動工作室→開幕），每組賽前由導播手動 cue 播放一次（非賽中自動切換用）" },
+    { "name": "選手名單", "description": "賽前選手報名名單 Roster Wall，適合介紹參賽選手、分組起跑前點名" },
+    { "name": "比賽中", "description": "賽道實況主節目，含賽事資訊/前三名/圈數字卡，適合比賽進行、領先集團、車手競速、過彎" },
+    { "name": "PGM SEH", "description": "多機位單格全屏切播，導播手動或多機位選某一路攝影機特寫，適合鎖定單一車手、特定賽道點" },
+    { "name": "SEH cam play", "description": "10 路多機位監看格，導播選單路進 PGM（監看用，非單獨播出畫面）" },
+    { "name": "終點衝刺", "description": "終點線攝影機全屏，適合最後一圈、衝刺、過終點線決勝時刻" },
+    { "name": "成績榜", "description": "完賽成績排行榜全屏，適合分組結束、公布名次、賽後成績回顧" },
+    { "name": "頒獎", "description": "頒獎台畫面，適合頒獎典禮、前三名表揚" },
+    { "name": "廠商片", "description": "贊助商廣告影片，適合無賽事動態時段、分組之間休息、選手間隔長、中場墊檔" },
+    { "name": "背板", "description": "贊助商背板靜態畫面，技術中斷或故障時的首選填補，也用於賽前賽後待機" },
+    { "name": "串場", "description": "贊助品牌牆動態影片，僅無賽事動態的空檔／分組之間墊檔用，與廠商片同性質，賽事進行中絕不切此場" },
+    { "name": "時刻表", "description": "賽程時刻表全屏，賽前或分組之間公布各組出發時間，僅無賽事空檔用，賽事進行中絕不切此場" }
+  ]
+}

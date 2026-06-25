@@ -1,0 +1,38 @@
+{
+  "//": "Multi-clip media playlist. Point MEDIA_PLAYLIST_PATH at a copy of this.",
+  "//scene": "scene = OBS scene name; source = Media/VLC source inside it (loop OFF).",
+  "//interstitial": "type 'video' advances when the clip ends; type 'image' holds holdMs.",
+  "loop": true,
+  "segments": [
+    {
+      "name": "贊助片 1",
+      "scene": "廠商片",
+      "source": "sponsor_media",
+      "interstitial": {
+        "type": "video",
+        "scene": "開場",
+        "source": "intro_media"
+      }
+    },
+    {
+      "name": "贊助片 2",
+      "scene": "廠商片2",
+      "source": "sponsor_media_2",
+      "interstitial": {
+        "type": "image",
+        "scene": "背板",
+        "holdMs": 5000
+      }
+    },
+    {
+      "name": "選手介紹",
+      "scene": "選手片",
+      "source": "athlete_media",
+      "interstitial": {
+        "type": "image",
+        "scene": "背板",
+        "holdMs": 3000
+      }
+    }
+  ]
+}
